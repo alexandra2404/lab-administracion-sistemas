@@ -2,6 +2,12 @@
 
 **Objetivo:** tener en un solo sitio los registros de un Windows Server, para poder buscarlos y analizarlos sin entrar en cada máquina.
 
+## Entorno
+
+- Ubuntu Server en VirtualBox con casi 9 GB de RAM, un disco de 100 GB para el sistema y otro de 5 GB para los datos de Elasticsearch (LVM).
+- Elasticsearch y Kibana en el Ubuntu Server.
+- Windows Server con Winlogbeat 8.17.4 enviando sus eventos al Ubuntu.
+
 ## 1. Los registros en Linux
 
 Antes de montar nada, practiqué a buscar sucesos a mano en `/var/log/syslog` y `/var/log/auth.log` con `grep`: la creación de un usuario `elastic` con `useradd`, el cambio de su contraseña, su alta en el grupo `sudo` y su primer inicio de sesión. Ese usuario es el que luego ejecuta Elasticsearch, para no hacerlo con el de administración.

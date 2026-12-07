@@ -2,6 +2,11 @@
 
 **Objetivo:** saber quién accede a un archivo importante y detectar intentos de inicio de sesión fallidos, en Windows y en Linux.
 
+## Entorno
+
+- Windows Server y un cliente Windows del dominio, para la auditoría del archivo.
+- El Ubuntu Server de la práctica anterior, con auditd, Auditbeat, Elasticsearch y Kibana.
+
 ## 1. Auditar un archivo en Windows Server
 
 Creé la carpeta `C:\Seguro` con un archivo `topsecurity.txt`. En sus propiedades de seguridad, en Opciones avanzadas > Auditoría, añadí una entrada para los usuarios del dominio que registra tanto los accesos correctos como los fallidos. Cada vez que alguien abre el archivo, Windows deja el evento **4663** en el registro de Seguridad, con la cuenta y la hora.

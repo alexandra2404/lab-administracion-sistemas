@@ -2,6 +2,12 @@
 
 En esta práctica monté un Active Directory sin Windows Server, con Samba 4 en Ubuntu Server, y después uní un Windows cliente al dominio.
 
+## Entorno
+
+- VirtualBox, con las máquinas en red interna.
+- Servidor `dc1-cvr`: Ubuntu Server 24.04 LTS con Samba 4 como controlador de dominio.
+- Un cliente Windows que se une al dominio.
+
 ## Preparar el servidor
 
 Le cambié el nombre con `hostnamectl set-hostname dc1-cvr`, le puse IP fija con netplan y DNS a `127.0.0.1`, y añadí el nombre completo en `/etc/hosts`.

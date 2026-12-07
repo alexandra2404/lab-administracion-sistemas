@@ -2,6 +2,10 @@
 
 En la práctica, TechCorp quería dejar de usar cron para las tareas de mantenimiento y pasarlas a systemd. Así tienen los logs en el journal, pueden poner dependencias y recuperan las tareas que no se ejecutaron porque el servidor estaba apagado.
 
+## Entorno
+
+- Ubuntu Server 24.04 LTS en VirtualBox (`srv-lnx-cv`), la misma máquina de la práctica de cron.
+
 Monté dos tareas.
 
 La primera es una copia de seguridad diaria (`manteniment-cv`). Es un servicio `oneshot` que se ejecuta con un usuario sin privilegios (`svc-backup`) y lo lanza un timer a las 2:30. Con `Persistent=true`, si el servidor estaba apagado a esa hora, la copia se hace al arrancar.

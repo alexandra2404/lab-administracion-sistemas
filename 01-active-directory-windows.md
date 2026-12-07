@@ -1,6 +1,10 @@
 # 1. Active Directory: FSMO, auditoría, papelera y copias de seguridad
 
-Dominio `techcorp.local` sobre Windows Server 2022/2025. La idea de la práctica era preparar el directorio para que la empresa pueda seguir funcionando si algo falla y para saber quién cambia qué.
+Dominio `techcorp.local` sobre Windows Server. La idea de la práctica era preparar el directorio para que la empresa pueda seguir funcionando si algo falla y para saber quién cambia qué.
+
+## Entorno
+
+- Dos máquinas virtuales con Windows Server: el controlador de dominio principal de `techcorp.local` y un segundo servidor que uní al dominio y promoví a controlador.
 
 ## Roles FSMO
 

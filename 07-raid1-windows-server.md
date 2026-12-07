@@ -2,6 +2,11 @@
 
 **Objetivo:** instalar Windows Server 2022 en dos discos en espejo, de forma que si uno se rompe el servidor siga arrancando desde el otro.
 
+## Entorno
+
+- VirtualBox, con una máquina virtual de dos discos de 50 GB.
+- Windows Server 2022, con `diskpart` y el Administrador de discos.
+
 ## 1. Primer intento: el espejo antes de instalar
 
 La máquina virtual tenía dos discos de 50 GB. En la pantalla de instalación abrí una consola con `Shift + F10` y con `diskpart` convertí los dos discos a dinámicos y creé los volúmenes en espejo:

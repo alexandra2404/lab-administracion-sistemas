@@ -2,6 +2,11 @@
 
 Primera práctica del curso: montar desde cero la organización del dominio `techcorp.local` usando PowerShell en lugar de la consola gráfica, para que se pueda repetir y documentar.
 
+## Entorno
+
+- Una máquina virtual con Windows Server como controlador del dominio `techcorp.local`.
+- Todo hecho desde PowerShell con el módulo ActiveDirectory.
+
 ## Unidades organizativas
 
 Separé por un lado los departamentos y por otro los recursos (grupos y equipos), todo colgando de una OU principal:

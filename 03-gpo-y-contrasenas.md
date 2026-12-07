@@ -2,6 +2,11 @@
 
 Sobre la estructura de la práctica anterior, configuré varias GPO para los puestos de trabajo y una política de contraseñas más estricta para el personal técnico.
 
+## Entorno
+
+- El mismo controlador de dominio de la práctica anterior, con Windows Server y la estructura de OU ya creada.
+- Las GPO se gestionan desde la consola de Administración de directivas de grupo.
+
 ## Bloqueo de USB
 
 GPO `GPO_Restriccions_Estacions`, en Configuración del equipo > Plantillas administrativas > Sistema > Acceso de almacenamiento extraíble, con "Todas las clases de almacenamiento extraíble: denegar acceso a todo".

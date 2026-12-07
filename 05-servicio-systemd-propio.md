@@ -1,5 +1,9 @@
 # 5. Gestión de servicios con systemd y un servicio propio
 
+## Entorno
+
+- El mismo Ubuntu Server 24.04 LTS de la práctica de Samba (`dc1-cvr`), en VirtualBox.
+
 ## Control de servicios
 
 Con `rsyslog` como ejemplo practiqué el ciclo completo: `status`, `is-active`, `start`, `stop`, `restart`, `reload`, `enable` / `disable` y, sobre todo, `mask` / `unmask`. Un servicio enmascarado apunta a `/dev/null` y no se puede arrancar ni a mano ni como dependencia de otro, lo cual es útil para asegurarse de que algo no se levanta.
