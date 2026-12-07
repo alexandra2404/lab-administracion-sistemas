@@ -1,0 +1,6 @@
+[Unit]
+Description=Alerta critica por fallo en la unidad %i
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/logger -p user.crit -t avis-fallada "ALERTA CRITICA: La unidad %i ha fallado y requiere revisión"

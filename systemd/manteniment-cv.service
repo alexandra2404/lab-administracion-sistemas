@@ -1,0 +1,29 @@
+[Unit]
+Description=Servicio de mantenimiento y copia de seguridad de datos de TechCorp
+Wants=network-online.target
+After=network-online.target local-fs.target
+ConditionPathExists=/srv/dades
+OnFailure=avis-fallada@%n.service
+
+[Service]
+Type=oneshot
+User=svc-backup
+Group=svc-backup
+ExecStart=/usr/local/sbin/backup_dades_cv.sh
+SyslogIdentifier=manteniment-cv
+
+# Límites de recursos
+CPUQuota=50%
+MemoryMax=256M
+Nice=15
+IOSchedulingClass=idle
+
+# Bastionado
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/var/backups/techcorp /var/log
+
+[Install]
+WantedBy=multi-user.target
